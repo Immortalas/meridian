@@ -66,9 +66,9 @@ export function Navbar() {
         </div>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <Button asChild variant="ghost" size="sm">
+          {/* <Button asChild variant="ghost" size="sm">
             <Link href="/contact">Sign In</Link>
-          </Button>
+          </Button> */}
           <Magnetic strength={0.25}>
             <Button asChild variant="brand" size="sm">
               <Link href="/contact">Book Consultation</Link>
